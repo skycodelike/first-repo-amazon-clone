@@ -47,6 +47,8 @@ Or view it live on GitHub Pages once uploaded.
 **Akash**  
 🌱 Beginner Web Developer  
 📚 Learning HTML, CSS & JavaScript and exploring web design!
+* learn how to work GitHub and git
+so I upload this project*
 
 ---
 
