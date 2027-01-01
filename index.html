@@ -1,6 +1,9 @@
 <!DOCTYPE html>
-<html>
-	<head><title>amazon clone</title>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>amazon clone</title>
 		<link rel="stylesheet" href="amazonitem/amazon.css">
 	</head>
   <body>
@@ -40,28 +43,54 @@
 				<div class="cart-text">Cart</div>
 			</div>
 		</div>
-		<div class="h-panel">
-			<a href="#" class="pwh"><div class="panel-all-icon border">
-				<div class="pallicon"></div>
-				<div class="panalltext">All</div>
-			</div></a>
-			<a href="#" class="border pwh"><p>MX Player</p></a>
-			<a href="#" class="border pwh"><p>Sell</p></a>
-			<a href="#" class="border pwh"><p>Bestsellers</p></a>
-			<a href="#" class="border pwh"><p>Today's Deals</p></a>
-			<a href="#" class="border pwh"><p>Mobiles</p></a>
-			<a href="#" class="border pwh"><p>Fashion</p></a>
-			<a href="#" class="border pwh"><p>Customer Service</p></a>
-			<a href="#" class="border pwh"><p>Prime</p></a>
-			<a href="#" class="border pwh"><p>New Releases</p></a>
-			<a href="#" class="border pwh"><p>Electronics</p></a>
-			<a href="#" class="border pwh"><p>Home & Kitchen</p></a>
-			<a href="#" class="border pwh"><p>Amazon Pay</p></a>
-			<a href="#" class="border pwh"><p>Car & Motorbike</p></a>
-			<a href="#" class="border pwh"><p>Computers</p></a>
-			<a href="#" class="border pwh"><p>Books</p></a>
+				<!-- Replace from <div class="h-panel"> down to </header> with this -->
+		<div class="panel-wrapper">
+			<input type="checkbox" id="menu-toggle" class="menu-checkbox">
+			
+			<!-- Only shows at 480px and below -->
+			<div class="mobile-panel-bar">
+				<label for="menu-toggle" class="panel-all-icon border mobile-all-btn">
+					<div class="pallicon"></div>
+					<div class="panalltext">All</div>
+					<span class="dropdown-arrow">▼</span>
+				</label>
+				<div class="mobile-quick-links">
+					<a href="#" class="border pwh"><p>Bestsellers</p></a>
+					<a href="#" class="border pwh"><p>Today's Deals</p></a>
+					<a href="#" class="border pwh"><p>Mobiles</p></a>
+					<a href="#" class="border pwh"><p>Prime</p></a>
+				</div>
+			</div>
+
+			<!-- Horizontal bar above 480px, Dropdown menu at 480px and below -->
+			<div class="h-panel">
+							<div class="mobile-panel-bar">
+				<label for="menu-toggle" class="panel-all-icon border mobile-all-btn">
+					<div class="pallicon"></div>
+					<div class="panalltext">All</div>
+					<span class="dropdown-arrow">▼</span>
+				</label>
+			</div>
+
+				<a href="#" class="border pwh"><p>MX Player</p></a>
+				<a href="#" class="border pwh"><p>Sell</p></a>
+				<a href="#" class="border pwh"><p>Bestsellers</p></a>
+				<a href="#" class="border pwh"><p>Today's Deals</p></a>
+				<a href="#" class="border pwh"><p>Mobiles</p></a>
+				<a href="#" class="border pwh"><p>Fashion</p></a>
+				<a href="#" class="border pwh"><p>Customer Service</p></a>
+				<a href="#" class="border pwh"><p>Prime</p></a>
+				<a href="#" class="border pwh"><p>New Releases</p></a>
+				<a href="#" class="border pwh"><p>Electronics</p></a>
+				<a href="#" class="border pwh"><p>Home & Kitchen</p></a>
+				<a href="#" class="border pwh"><p>Amazon Pay</p></a>
+				<a href="#" class="border pwh"><p>Car & Motorbike</p></a>
+				<a href="#" class="border pwh"><p>Computers</p></a>
+				<a href="#" class="border pwh"><p>Books</p></a>
+			</div>
 		</div>
 	</header>
+
 	<div class="hero-section"></div>
 	<div class="a-section-box">
 		<div class="a-section-box1 asectionbox">
@@ -130,9 +159,6 @@
 				<button class="company-s-shop-button">SHOP NOW</button>
 			</div>
 		</div>
-		
-	
-
 	</div>
 	<footer class="amazon-footer">
 		<div><a href="#"> <div class="ama-panel-1">Back to top</div></a></div>
@@ -221,4 +247,4 @@
 		</div>
 	</footer>
   </body>
-</html> 
+</html>
